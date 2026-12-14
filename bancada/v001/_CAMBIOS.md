@@ -28,3 +28,9 @@
 | `src/main.ts` | agregado |  | Entrada provisoria que muestra los datos cargados |
 | `tsconfig.json` | agregado |  |  |
 | `vite.config.ts` | agregado |  |  |
+
+## Contenido actual de esta carpeta (tras cerrar v002)
+
+Se conservan solo los archivos que cambiaron o se borraron en v002. El resto paso a v002 sin cambios (19 archivos).
+
+- `README.md` (modificado en v002)
