@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bancada · prueba de sonido</title>
+<meta name="claude:search" content="Página de prueba técnica que simula en tiempo real el sonido de un motor de moto monocilíndrico de 125 cc. Se enciende el motor, se acelera con un botón o la tecla W y se cambian piezas como el silenciador, el colector, el árbol de levas y el volante. Muestra rpm, potencia, par, temperatura y la carga de CPU del audio, con estética oscura de taller y acentos ámbar.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --fondo:#1A1714; --panel:#24201C; --borde:#3A332B; --texto:#EDE6DA; --suave:#A89C8A; --ambar:#F0A030; --rojo:#E5533D; --verde:#7FD18B; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font-family: 'Barlow', system-ui, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 24px 20px 40px; display: flex; flex-direction: column; gap: 18px; }
+  h1 { margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 30px; letter-spacing: 2px; color: var(--ambar); text-transform: uppercase; }
+  p { margin: 0; color: var(--suave); line-height: 1.45; }
+  .fila { display: flex; flex-wrap: wrap; gap: 18px; }
+  .panel { background: var(--panel); border: 1px solid var(--borde); border-radius: 6px; padding: 16px; flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px; }
+  .etiqueta { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: var(--suave); }
+  .numero { font-family: 'Barlow Condensed', sans-serif; font-size: 64px; font-weight: 700; line-height: 1; }
+  .datos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .dato strong { display: block; font-family: 'Barlow Condensed', sans-serif; font-size: 26px; }
+  button { min-height: 48px; padding: 0 18px; border-radius: 4px; border: 1px solid var(--borde); background: #2E2924; color: var(--texto); font: 600 15px 'Barlow', sans-serif; cursor: pointer; }
+  button.principal { background: var(--ambar); color: var(--fondo); border: none; font-family: 'Barlow Condensed', sans-serif; font-size: 20px; letter-spacing: 1px; text-transform: uppercase; }
+  button:disabled { opacity: .5; cursor: default; }
+  #acelerador { min-height: 120px; width: 100%; font-size: 18px; touch-action: none; user-select: none; }
+  #acelerador.activo { background: var(--ambar); color: var(--fondo); }
+  label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; }
+  input[type=range] { width: 100%; accent-color: var(--ambar); }
+  select { min-height: 40px; background: #2E2924; color: var(--texto); border: 1px solid var(--borde); border-radius: 4px; padding: 0 8px; font: 15px 'Barlow', sans-serif; }
+  .barra { height: 10px; background: #2E2924; border-radius: 5px; overflow: hidden; }
+  .barra div { height: 100%; width: 0; background: var(--ambar); transition: width .1s; }
+  .corte { color: var(--rojo); font-weight: 600; visibility: hidden; }
+  .aviso { font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <h1>Bancada · prueba de sonido</h1>
+    <p>Monocilíndrico 4T de 125 cc. El sonido se calcula en tiempo real con un modelo físico (WebAssembly dentro de un AudioWorklet). Es un sintetizador provisorio: la meta de esta prueba es medir la carga de CPU y ver si suena sin cortes en tu equipo.</p>
+  </div>
+
+  <div class="fila">
+    <button id="activar" class="principal">Activar audio</button>
+    <button id="encender" disabled>Encender motor</button>
+  </div>
+
+  <div class="fila">
+    <section class="panel">
+      <div class="etiqueta">Revoluciones</div>
+      <div><span id="rpm" class="numero">0</span> <span class="etiqueta">rpm</span> <span id="corte" class="corte">CORTE</span></div>
+      <div class="barra"><div id="barraRpm"></div></div>
+      <div class="datos">
+        <div class="dato"><span class="etiqueta">Potencia</span><strong id="hp">0,0 HP</strong></div>
+        <div class="dato"><span class="etiqueta">Par</span><strong id="par">0,0 N·m</strong></div>
+        <div class="dato"><span class="etiqueta">Temperatura</span><strong id="temp">25 °C</strong></div>
+        <div class="dato"><span class="etiqueta">Carga de CPU del audio</span><strong id="carga">0,0 %</strong></div>
+      </div>
+      <p class="aviso" id="infoAudio">Audio inactivo.</p>
+    </section>
+
+    <section class="panel">
+      <button id="acelerador" disabled>Mantené apretado para acelerar<br><span class="etiqueta">o tecla W / barra espaciadora</span></button>
+      <label>Acelerador fijo: <span id="valorFijo">0 %</span><input id="fijo" type="range" min="0" max="100" value="0"></label>
+    </section>
+  </div>
+
+  <div class="fila">
+    <section class="panel">
+      <div class="etiqueta">Piezas</div>
+      <label>Silenciador
+        <select id="silenciador"><option value="0">Original</option><option value="1" selected>Deportivo</option><option value="2">Directo</option></select>
+      </label>
+      <label>Largo del colector: <span id="vColector">0,55 m</span><input id="colector" type="range" min="25" max="100" value="55"></label>
+      <label>Árbol de levas, pico de potencia: <span id="vLeva">8.500 rpm</span><input id="leva" type="range" min="6000" max="10500" step="250" value="8500"></label>
+      <label>Masa del volante: <span id="vVolante">0,9 kg</span><input id="volante" type="range" min="3" max="20" value="9"></label>
+    </section>
+    <section class="panel">
+      <div class="etiqueta">Prueba de rendimiento</div>
+      <label>Calidad de simulación (subpasos por muestra)
+        <select id="calidad"><option>1</option><option selected>2</option><option>4</option><option>8</option><option>16</option><option>32</option><option>64</option></select>
+      </label>
+      <p class="aviso">Subí la calidad para cargar más el procesador y ver hasta dónde aguanta sin cortes. engine-sim va a pesar bastante más que este modelo: lo que importa es el margen.</p>
+    </section>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
