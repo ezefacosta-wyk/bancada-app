@@ -1,0 +1,39 @@
+{
+ "rarezas": ["comun", "reforzada", "competicion", "prototipo"],
+ "marcas": [
+  {"id": "cardan", "nombre": "Cardán", "perfil": "económica"},
+  {"id": "pampa-moto", "nombre": "Pampa Moto", "perfil": "confiable"},
+  {"id": "ruta-40", "nombre": "Ruta 40 Parts", "perfil": "vintage"},
+  {"id": "brennwerk", "nombre": "Brennwerk", "perfil": "artesanal"},
+  {"id": "kiyomi", "nombre": "Kiyomi", "perfil": "experimental"},
+  {"id": "vulcano", "nombre": "Vulcano Racing", "perfil": "competición"}
+ ],
+ "nota_marcas": "Nombres de trabajo: verificar contra registros de marcas antes de publicar.",
+ "ranuras": [
+  {"id": "cilindro-piston", "nombre": "Cilindro y pistón", "parametros": ["diametro_mm", "relacion_compresion"]},
+  {"id": "ciguenal-biela", "nombre": "Cigüeñal y biela", "parametros": ["carrera_mm", "masa_rotante_kg", "largo_biela_mm"]},
+  {"id": "distribucion", "nombre": "Árbol de levas", "parametros": ["alzada_mm", "duracion_grados", "cruce_grados"]},
+  {"id": "culata", "nombre": "Culata", "parametros": ["valvulas_por_cilindro", "caudal_puertos"]},
+  {"id": "admision", "nombre": "Admisión", "parametros": ["diametro_carburador_mm", "filtro"]},
+  {"id": "colector", "nombre": "Colector de escape", "parametros": ["largo_mm", "diametro_mm"]},
+  {"id": "silenciador", "nombre": "Silenciador", "parametros": ["tipo"]},
+  {"id": "encendido", "nombre": "Encendido", "parametros": ["avance_grados", "corte_rpm"]},
+  {"id": "volante", "nombre": "Volante de inercia", "parametros": ["masa_kg"]},
+  {"id": "transmision", "nombre": "Caja y embrague", "parametros": ["relaciones", "relacion_final"]},
+  {"id": "refrigeracion", "nombre": "Refrigeración", "parametros": ["tipo"]}
+ ],
+ "piezas": [
+  {"id": "levas-kiyomi-s2", "nombre": "Árbol de levas Deportivo S2", "ranura": "distribucion", "marca": "kiyomi", "rareza": "reforzada", "efecto": "Alzada y duración de las válvulas. Define el ralentí y el rango de rpm."},
+  {"id": "ciguenal-cardan-49", "nombre": "Cigüeñal carrera 49 mm", "ranura": "ciguenal-biela", "marca": "cardan", "rareza": "comun", "efecto": "Carrera y masa. Más carrera da par abajo; menos, régimen alto."},
+  {"id": "biela-brennwerk-forjada", "nombre": "Biela forjada", "ranura": "ciguenal-biela", "marca": "brennwerk", "rareza": "competicion", "efecto": "Largo y peso. Una biela liviana sube de vueltas más rápido."},
+  {"id": "piston-vulcano-alta", "nombre": "Pistón de alta compresión", "ranura": "cilindro-piston", "marca": "vulcano", "rareza": "competicion", "efecto": "Compresión. Más potencia, pero más riesgo de detonación."},
+  {"id": "cilindro-cardan-57", "nombre": "Cilindro 57 mm", "ranura": "cilindro-piston", "marca": "cardan", "rareza": "comun", "efecto": "Diámetro y aletas. Define cilindrada y cuánto calor disipa."},
+  {"id": "culata-kiyomi-4v", "nombre": "Tapa de cilindro 4 válvulas", "ranura": "culata", "marca": "kiyomi", "rareza": "reforzada", "efecto": "Puertos y válvulas. Cuánto aire respira el motor a alto régimen."},
+  {"id": "valvulas-brennwerk-inox", "nombre": "Válvulas de acero inoxidable", "ranura": "culata", "marca": "brennwerk", "rareza": "reforzada", "efecto": "Tamaño de cabeza y resortes. Más caudal y menos flotación a alta rpm."},
+  {"id": "bancada-pampa-125", "nombre": "Bancada Serie 125", "ranura": "base", "marca": "pampa-moto", "rareza": "comun", "efecto": "El cárter que define la familia del motor y qué cigüeñales acepta."},
+  {"id": "distribuidor-ruta40", "nombre": "Distribuidor mecánico", "ranura": "encendido", "marca": "ruta-40", "rareza": "comun", "efecto": "Reparte la chispa entre cilindros y fija el avance. Solo varios cilindros."},
+  {"id": "bujia-brennwerk-iridio", "nombre": "Bujía de iridio", "ranura": "encendido", "marca": "brennwerk", "rareza": "reforzada", "efecto": "Grado térmico. Chispa estable cuando el motor está caliente."},
+  {"id": "carburador-pampa-26", "nombre": "Carburador 26 mm", "ranura": "admision", "marca": "pampa-moto", "rareza": "comun", "efecto": "Diámetro. Más aire arriba, a cambio de respuesta abajo."},
+  {"id": "escape-vulcano-deportivo", "nombre": "Escape deportivo", "ranura": "silenciador", "marca": "vulcano", "rareza": "competicion", "efecto": "Largo del colector y silenciador. Timbre, volumen y dónde aparece el par."}
+ ]
+}

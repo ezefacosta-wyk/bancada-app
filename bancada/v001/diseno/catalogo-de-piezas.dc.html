@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Catálogo de piezas, estilo Taller</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#F0A030}a:hover{color:#FFC46B}
+</style>
+</helmet>
+<div style="width: 1280px; box-sizing: border-box; background: #1A1714; color: #EDE6DA; font-family: 'Barlow', sans-serif; padding: 36px 40px 40px; display: flex; flex-direction: column; gap: 24px">
+
+  <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="acero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E675D"/><stop offset="0.35" stop-color="#E6DED0"/><stop offset="0.6" stop-color="#B3AA9C"/><stop offset="1" stop-color="#5A534A"/></linearGradient>
+      <linearGradient id="aceroH" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6E675D"/><stop offset="0.4" stop-color="#E6DED0"/><stop offset="0.65" stop-color="#B3AA9C"/><stop offset="1" stop-color="#5A534A"/></linearGradient>
+      <linearGradient id="alu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2ECE2"/><stop offset="0.5" stop-color="#C9C1B4"/><stop offset="1" stop-color="#8F887D"/></linearGradient>
+      <linearGradient id="fundicion" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3A342D"/><stop offset="0.45" stop-color="#6A6157"/><stop offset="1" stop-color="#2E2924"/></linearGradient>
+      <linearGradient id="calor" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6B4A8A"/><stop offset="0.25" stop-color="#B0763A"/><stop offset="0.55" stop-color="#D8CFC0"/><stop offset="1" stop-color="#9C958A"/></linearGradient>
+      <linearGradient id="ceramica" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#CFC6B8"/></linearGradient>
+    </defs>
+  </svg>
+
+  <header style="display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; border-bottom: 1px solid #3A332B; padding-bottom: 18px">
+    <div>
+      <div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 3px; color: #F0A030">BANCADA · TIENDA DE PIEZAS</div>
+      <h1 style="margin: 6px 0 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 44px; letter-spacing: 1px; text-transform: uppercase">Catálogo de piezas</h1>
+    </div>
+    <p style="margin: 0; max-width: 520px; font-size: 15px; line-height: 1.45; color: #A89C8A">Cada pieza dice en qué ranura va y qué cambia en el sonido o en el dinamómetro. Las marcas son ficticias.</p>
+  </header>
+
+  <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px">
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Árbol de levas" stroke="#120F0C" stroke-width="1.2">
+        <rect x="10" y="52" width="9" height="56" rx="2" fill="url(#aceroH)"/><path d="M10 58h9M10 66h9M10 74h9M10 82h9M10 90h9M10 98h9" stroke-width="0.8"/>
+        <rect x="18" y="74" width="230" height="12" rx="4" fill="url(#acero)"/>
+        <rect x="34" y="66" width="16" height="28" rx="3" fill="url(#acero)"/>
+        <rect x="124" y="66" width="16" height="28" rx="3" fill="url(#acero)"/>
+        <rect x="222" y="66" width="16" height="28" rx="3" fill="url(#acero)"/>
+        <path d="M68 90 C68 70 72 44 80 44 C88 44 92 70 92 90 Z" fill="url(#aceroH)"/>
+        <path d="M96 70 C96 90 100 116 108 116 C116 116 120 90 120 70 Z" fill="url(#aceroH)"/>
+        <path d="M158 90 C158 70 162 44 170 44 C178 44 182 70 182 90 Z" fill="url(#aceroH)"/>
+        <path d="M186 70 C186 90 190 116 198 116 C206 116 210 90 210 70 Z" fill="url(#aceroH)"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Árbol de levas</h2><span style="font-size: 12px; font-weight: 600; color: #7FB3D1">REFORZADA</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: distribución</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Alzada y duración de las válvulas. Define el ralentí y el rango de rpm.</p>
+      <div style="font-size: 13px; color: #A89C8A">Kiyomi · Deportivo S2</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Cigüeñal" stroke="#120F0C" stroke-width="1.2">
+        <rect x="12" y="73" width="74" height="14" rx="3" fill="url(#acero)"/><path d="M20 80h18" stroke="#5A534A" stroke-width="2"/>
+        <path d="M86 40 H104 V140 Q86 140 86 122 Z" fill="url(#fundicion)"/>
+        <path d="M156 40 H174 V122 Q174 140 156 140 Z" fill="url(#fundicion)"/>
+        <rect x="104" y="40" width="52" height="16" rx="3" fill="url(#acero)"/>
+        <rect x="174" y="73" width="74" height="14" rx="3" fill="url(#acero)"/><rect x="222" y="76" width="16" height="4" fill="#3A342D"/>
+        <circle cx="95" cy="108" r="4" fill="#1A1714"/><circle cx="165" cy="108" r="4" fill="#1A1714"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Cigüeñal</h2><span style="font-size: 12px; font-weight: 600; color: #A89C8A">COMÚN</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: cigüeñal y biela</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Carrera y masa. Más carrera da par abajo; menos, régimen alto.</p>
+      <div style="font-size: 13px; color: #A89C8A">Cardán · Carrera 49 mm</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Biela" stroke="#120F0C" stroke-width="1.2">
+        <path d="M84 66 L198 72 L198 88 L84 94 Z" fill="url(#acero)"/><path d="M96 78 L190 79" stroke="#5A534A" stroke-width="3"/>
+        <circle cx="62" cy="80" r="34" fill="url(#acero)"/><circle cx="62" cy="80" r="21" fill="#1A1714"/>
+        <rect x="24" y="76" width="76" height="8" fill="#1E1A16" stroke="none"/><path d="M24 76H41M83 76H100M24 84H41M83 84H100" stroke-width="1"/>
+        <rect x="28" y="62" width="8" height="10" fill="url(#aceroH)"/><rect x="88" y="62" width="8" height="10" fill="url(#aceroH)"/>
+        <circle cx="210" cy="80" r="20" fill="url(#acero)"/><circle cx="210" cy="80" r="11" fill="#1A1714"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Biela</h2><span style="font-size: 12px; font-weight: 600; color: #F0A030">COMPETICIÓN</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: cigüeñal y biela</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Largo y peso. Una biela liviana sube de vueltas más rápido.</p>
+      <div style="font-size: 13px; color: #A89C8A">Brennwerk · Forjada</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Pistón con aros y perno" stroke="#120F0C" stroke-width="1.2">
+        <path d="M76 30 Q76 22 84 22 H164 Q172 22 172 30 V132 Q172 138 164 138 H84 Q76 138 76 132 Z" fill="url(#alu)"/>
+        <path d="M76 36H172M76 44H172M76 52H172" stroke="#3A342D" stroke-width="2.5"/>
+        <circle cx="124" cy="94" r="16" fill="url(#alu)"/><circle cx="124" cy="94" r="9" fill="#1A1714"/>
+        <rect x="186" y="86" width="60" height="16" rx="8" fill="url(#acero)"/><ellipse cx="240" cy="94" rx="3" ry="6" fill="#1A1714"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Pistón</h2><span style="font-size: 12px; font-weight: 600; color: #F0A030">COMPETICIÓN</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: cilindro y pistón</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Compresión. Más potencia, pero más riesgo de detonación.</p>
+      <div style="font-size: 13px; color: #A89C8A">Vulcano Racing · Alta compresión</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Cilindro con aletas de refrigeración" stroke="#120F0C" stroke-width="1.2">
+        <rect x="94" y="22" width="72" height="118" fill="url(#fundicion)"/>
+        <rect x="62" y="30" width="136" height="6" rx="2" fill="url(#alu)"/><rect x="62" y="42" width="136" height="6" rx="2" fill="url(#alu)"/><rect x="62" y="54" width="136" height="6" rx="2" fill="url(#alu)"/><rect x="62" y="66" width="136" height="6" rx="2" fill="url(#alu)"/><rect x="62" y="78" width="136" height="6" rx="2" fill="url(#alu)"/><rect x="62" y="90" width="136" height="6" rx="2" fill="url(#alu)"/><rect x="62" y="102" width="136" height="6" rx="2" fill="url(#alu)"/><rect x="62" y="114" width="136" height="6" rx="2" fill="url(#alu)"/>
+        <ellipse cx="130" cy="22" rx="40" ry="8" fill="url(#alu)"/><ellipse cx="130" cy="22" rx="27" ry="5" fill="#1A1714"/>
+        <rect x="80" y="134" width="100" height="10" rx="2" fill="url(#alu)"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Cilindro</h2><span style="font-size: 12px; font-weight: 600; color: #A89C8A">COMÚN</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: cilindro y pistón</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Diámetro y aletas. Define cilindrada y cuánto calor disipa.</p>
+      <div style="font-size: 13px; color: #A89C8A">Cardán · 57 mm</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Tapa de cilindro con tapa de válvulas" stroke="#120F0C" stroke-width="1.2">
+        <rect x="56" y="54" width="148" height="76" rx="6" fill="url(#alu)"/>
+        <path d="M70 60V124M82 60V124M94 60V124M166 60V124M178 60V124M190 60V124" stroke="#8F887D" stroke-width="2"/>
+        <rect x="74" y="28" width="112" height="28" rx="8" fill="url(#fundicion)"/><circle cx="88" cy="42" r="3" fill="#C9C1B4"/><circle cx="172" cy="42" r="3" fill="#C9C1B4"/>
+        <circle cx="130" cy="94" r="13" fill="url(#acero)"/><circle cx="130" cy="94" r="6" fill="#1A1714"/>
+        <rect x="30" y="80" width="28" height="28" rx="4" fill="url(#alu)"/><ellipse cx="32" cy="94" rx="4" ry="10" fill="#1A1714"/>
+        <rect x="202" y="80" width="28" height="28" rx="4" fill="url(#alu)"/><ellipse cx="228" cy="94" rx="4" ry="10" fill="#1A1714"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Tapa de cilindro</h2><span style="font-size: 12px; font-weight: 600; color: #7FB3D1">REFORZADA</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: culata</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Puertos y válvulas. Cuánto aire respira el motor a alto régimen.</p>
+      <div style="font-size: 13px; color: #A89C8A">Kiyomi · 4 válvulas</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Válvulas de admisión y escape con resortes" stroke="#120F0C" stroke-width="1.2">
+        <rect x="93" y="16" width="7" height="110" fill="url(#aceroH)"/><path d="M93 124 Q92 134 70 140 H123 Q101 134 100 124 Z" fill="url(#acero)"/>
+        <path d="M84 34 L110 40 L84 46 L110 52 L84 58 L110 64 L84 70 L110 76" fill="none" stroke="#C9C1B4" stroke-width="2.5"/><rect x="82" y="28" width="30" height="5" rx="2" fill="url(#acero)"/>
+        <rect x="163" y="16" width="7" height="110" fill="url(#aceroH)"/><path d="M163 124 Q162 133 144 138 H189 Q171 133 170 124 Z" fill="url(#calor)"/>
+        <path d="M154 34 L180 40 L154 46 L180 52 L154 58 L180 64 L154 70 L180 76" fill="none" stroke="#C9C1B4" stroke-width="2.5"/><rect x="152" y="28" width="30" height="5" rx="2" fill="url(#acero)"/>
+        <text x="96" y="156" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="12" fill="#A89C8A" stroke="none">ADMISIÓN</text><text x="166" y="156" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="12" fill="#A89C8A" stroke="none">ESCAPE</text>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Válvulas</h2><span style="font-size: 12px; font-weight: 600; color: #7FB3D1">REFORZADA</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: culata</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Tamaño de cabeza y resortes. Más caudal y menos flotación a alta rpm.</p>
+      <div style="font-size: 13px; color: #A89C8A">Brennwerk · Acero inoxidable</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Bancada o cárter de aluminio" stroke="#120F0C" stroke-width="1.2">
+        <path d="M44 44 H160 Q222 44 222 100 Q222 142 172 142 H64 Q32 142 32 110 V60 Q32 44 44 44 Z" fill="url(#alu)"/>
+        <rect x="94" y="26" width="72" height="20" rx="2" fill="url(#alu)"/><circle cx="104" cy="36" r="3" fill="#1A1714"/><circle cx="156" cy="36" r="3" fill="#1A1714"/>
+        <circle cx="130" cy="96" r="28" fill="url(#acero)"/><circle cx="130" cy="96" r="15" fill="#1A1714"/>
+        <circle cx="48" cy="60" r="4" fill="#5A534A"/><circle cx="48" cy="126" r="4" fill="#5A534A"/><circle cx="200" cy="70" r="4" fill="#5A534A"/><circle cx="196" cy="128" r="4" fill="#5A534A"/><circle cx="130" cy="134" r="4" fill="#5A534A"/>
+        <path d="M70 52 V134" stroke="#8F887D" stroke-dasharray="4 3"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Bancada</h2><span style="font-size: 12px; font-weight: 600; color: #A89C8A">COMÚN</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Base del motor</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">El cárter que define la familia del motor y qué cigüeñales acepta.</p>
+      <div style="font-size: 13px; color: #A89C8A">Pampa Moto · Serie 125</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Distribuidor de encendido con tapa y torres de cables" stroke="#120F0C" stroke-width="1.2">
+        <rect x="110" y="62" width="40" height="66" fill="url(#aceroH)"/>
+        <path d="M98 64 Q98 30 130 28 Q162 30 162 64 Z" fill="#2E2924"/>
+        <rect x="104" y="18" width="10" height="18" rx="2" fill="#3A342D"/><rect x="125" y="10" width="10" height="20" rx="2" fill="#3A342D"/><rect x="146" y="18" width="10" height="18" rx="2" fill="#3A342D"/>
+        <rect x="92" y="108" width="76" height="8" rx="2" fill="url(#alu)"/>
+        <rect x="124" y="128" width="12" height="18" fill="url(#aceroH)"/><path d="M121 146h18v6h-18z" fill="url(#acero)"/>
+        <rect x="150" y="80" width="22" height="16" rx="3" fill="url(#alu)"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Distribuidor</h2><span style="font-size: 12px; font-weight: 600; color: #A89C8A">COMÚN</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: encendido · multicilindro</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Reparte la chispa entre cilindros y fija el avance de encendido.</p>
+      <div style="font-size: 13px; color: #A89C8A">Ruta 40 Parts · Mecánico</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Bujía" stroke="#120F0C" stroke-width="1.2">
+        <rect x="18" y="72" width="22" height="16" rx="3" fill="url(#acero)"/>
+        <path d="M40 66 H120 V94 H40 Z" fill="url(#ceramica)"/><path d="M52 66V94M64 66V94M76 66V94M88 66V94" stroke="#B3AA9C"/>
+        <rect x="120" y="58" width="34" height="44" rx="2" fill="url(#acero)"/><path d="M131 58V102M143 58V102" stroke="#5A534A"/>
+        <rect x="154" y="68" width="56" height="24" fill="url(#acero)"/><path d="M160 68l6 24M168 68l6 24M176 68l6 24M184 68l6 24M192 68l6 24M200 68l6 24" stroke="#5A534A"/>
+        <rect x="210" y="76" width="14" height="8" fill="url(#ceramica)"/><path d="M224 80 H234 V70" fill="none" stroke="#B3AA9C" stroke-width="3"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Bujía</h2><span style="font-size: 12px; font-weight: 600; color: #7FB3D1">REFORZADA</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: encendido</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Grado térmico. Chispa estable cuando el motor está caliente.</p>
+      <div style="font-size: 13px; color: #A89C8A">Brennwerk · Iridio</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Carburador" stroke="#120F0C" stroke-width="1.2">
+        <path d="M30 52 Q52 60 64 64 V96 Q52 100 30 108 Z" fill="url(#alu)"/><ellipse cx="30" cy="80" rx="6" ry="28" fill="#1A1714"/>
+        <rect x="64" y="54" width="100" height="52" rx="4" fill="url(#alu)"/>
+        <rect x="94" y="26" width="40" height="30" rx="6" fill="url(#alu)"/><rect x="108" y="12" width="12" height="16" rx="2" fill="url(#acero)"/>
+        <rect x="82" y="106" width="64" height="32" rx="10" fill="url(#alu)"/><circle cx="114" cy="138" r="4" fill="url(#acero)"/>
+        <rect x="164" y="64" width="44" height="32" rx="3" fill="url(#alu)"/><rect x="204" y="60" width="8" height="40" rx="2" fill="url(#acero)"/>
+        <circle cx="150" cy="70" r="5" fill="url(#acero)"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Carburador</h2><span style="font-size: 12px; font-weight: 600; color: #A89C8A">COMÚN</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: admisión</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Diámetro. Más aire arriba, a cambio de respuesta abajo.</p>
+      <div style="font-size: 13px; color: #A89C8A">Pampa Moto · 26 mm</div>
+    </article>
+
+    <article style="background: #24201C; border: 1px solid #F0A030; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="background: #1E1A16; border-radius: 4px"><svg viewBox="0 0 260 160" style="width: 100%; display: block" role="img" aria-label="Colector de escape y silenciador deportivo" stroke="#120F0C" stroke-width="1.2">
+        <rect x="14" y="30" width="10" height="34" rx="2" fill="url(#acero)"/>
+        <path d="M24 47 C70 47 84 60 96 86 C106 108 118 114 140 114" fill="none" stroke="#120F0C" stroke-width="16" stroke-linecap="round"/>
+        <path d="M24 47 C70 47 84 60 96 86 C106 108 118 114 140 114" fill="none" stroke="url(#calor)" stroke-width="13" stroke-linecap="round"/>
+        <rect x="136" y="92" width="104" height="44" rx="22" fill="url(#acero)"/><path d="M160 92V136M216 92V136" stroke="#5A534A"/>
+        <ellipse cx="238" cy="114" rx="6" ry="18" fill="#3A342D"/><ellipse cx="238" cy="114" rx="3" ry="8" fill="#1A1714"/>
+      </svg></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase">Escape</h2><span style="font-size: 12px; font-weight: 600; color: #F0A030">COMPETICIÓN</span></div>
+      <div style="font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #A89C8A">Ranura: colector y silenciador</div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.4">Largo del colector y silenciador. Timbre, volumen y dónde aparece el par.</p>
+      <div style="font-size: 13px; color: #A89C8A">Vulcano Racing · Deportivo</div>
+    </article>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1220}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,712 @@
+{
+ "gravedades": [
+  "leve",
+  "media",
+  "grave",
+  "rotura"
+ ],
+ "fallas": [
+  {
+   "id": "bancada-carter-dos-mitades",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Bancada (cárter, dos mitades)",
+   "armado": "Junta o sellador; apriete en orden cruzado",
+   "falla": "Mitades desalineadas o mal selladas",
+   "sintoma": "Pierde aceite; humo y olor a aceite quemado",
+   "gravedad": "media"
+  },
+  {
+   "id": "rodamientos-de-bancada",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Rodamientos de bancada",
+   "armado": "Montaje a presión, a escuadra",
+   "falla": "Rodamiento torcido o flojo",
+   "sintoma": "Zumbido grave que sube con las rpm; vibración",
+   "gravedad": "grave"
+  },
+  {
+   "id": "ciguenal",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Cigüeñal",
+   "armado": "Juego axial con suplementos",
+   "falla": "Juego excesivo o nulo",
+   "sintoma": "Golpeteo al soltar el acelerador, o se frena en caliente",
+   "gravedad": "grave"
+  },
+  {
+   "id": "biela-y-cojinete-de-agujas",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Biela y cojinete de agujas",
+   "armado": "Cojinete correcto, lubricado al armar",
+   "falla": "Cojinete seco o equivocado",
+   "sintoma": "Golpe metálico a altas rpm que empeora hasta romper la biela",
+   "gravedad": "rotura"
+  },
+  {
+   "id": "bulon-y-seguros",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Bulón y seguros",
+   "armado": "Ambos seguros puestos y asentados en su ranura",
+   "falla": "Falta un seguro",
+   "sintoma": "El bulón se corre y raya el cilindro",
+   "gravedad": "rotura"
+  },
+  {
+   "id": "piston",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Pistón",
+   "armado": "Flecha de la cabeza hacia el escape",
+   "falla": "Pistón invertido",
+   "sintoma": "Golpeteo en frío y menos potencia",
+   "gravedad": "media"
+  },
+  {
+   "id": "aros-compresion-1-o-y-2-o-rascador",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Aros (compresión 1.º y 2.º, rascador)",
+   "armado": "Orden, marca hacia arriba, aberturas desfasadas 120°",
+   "falla": "Aros invertidos o aberturas alineadas",
+   "sintoma": "Baja compresión, humo azul, consume aceite",
+   "gravedad": "media"
+  },
+  {
+   "id": "luz-de-puntas-de-aros",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Luz de puntas de aros",
+   "armado": "Medida con galga dentro del cilindro",
+   "falla": "Luz demasiado chica",
+   "sintoma": "Los aros se tocan en caliente y rayan el cilindro",
+   "gravedad": "grave"
+  },
+  {
+   "id": "cilindro",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Cilindro",
+   "armado": "Juego pistón–cilindro según el diámetro",
+   "falla": "Juego excesivo o insuficiente",
+   "sintoma": "Excesivo: golpeteo y humo. Insuficiente: se agarrota",
+   "gravedad": "grave"
+  },
+  {
+   "id": "junta-de-base",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Junta de base",
+   "armado": "Espesor correcto",
+   "falla": "Junta más gruesa o más fina",
+   "sintoma": "Cambia la compresión: menos potencia o detonación",
+   "gravedad": "leve"
+  },
+  {
+   "id": "relacion-de-compresion",
+   "sistema": "Bloque, cigüeñal y pistón",
+   "pieza": "Relación de compresión",
+   "armado": "Resultado de pistón, junta y tapa",
+   "falla": "Demasiado alta para el combustible",
+   "sintoma": "Detonación (cascabeleo) a plena carga",
+   "gravedad": "grave"
+  },
+  {
+   "id": "tapa-de-cilindro",
+   "sistema": "Culata y distribución",
+   "pieza": "Tapa de cilindro",
+   "armado": "Apriete en cruz, en dos pasos, al torque indicado",
+   "falla": "Apriete desparejo o insuficiente",
+   "sintoma": "Fuga de compresión: soplido y menos potencia",
+   "gravedad": "grave"
+  },
+  {
+   "id": "junta-de-tapa-de-cilindro",
+   "sistema": "Culata y distribución",
+   "pieza": "Junta de tapa de cilindro",
+   "armado": "Nueva, con los agujeros alineados",
+   "falla": "Reutilizada o mal puesta",
+   "sintoma": "Soplido rítmico y sobrecalentamiento",
+   "gravedad": "grave"
+  },
+  {
+   "id": "valvulas-de-admision-y-escape",
+   "sistema": "Culata y distribución",
+   "pieza": "Válvulas de admisión y escape",
+   "armado": "Asientos esmerilados; cada una en su lado",
+   "falla": "Asiento malo o válvulas cambiadas de lugar",
+   "sintoma": "Baja compresión y petardeo en el escape",
+   "gravedad": "media"
+  },
+  {
+   "id": "resortes-platillos-y-chavetas",
+   "sistema": "Culata y distribución",
+   "pieza": "Resortes, platillos y chavetas",
+   "armado": "Chavetas asentadas en la ranura del vástago",
+   "falla": "Chaveta suelta",
+   "sintoma": "La válvula cae dentro del cilindro",
+   "gravedad": "rotura"
+  },
+  {
+   "id": "retenes-de-valvula",
+   "sistema": "Culata y distribución",
+   "pieza": "Retenes de válvula",
+   "armado": "Nuevos y bien calzados",
+   "falla": "Retén dañado",
+   "sintoma": "Humo azul al acelerar después del ralentí",
+   "gravedad": "leve"
+  },
+  {
+   "id": "juego-de-valvulas",
+   "sistema": "Culata y distribución",
+   "pieza": "Juego de válvulas",
+   "armado": "Galga en frío, con el pistón arriba en compresión",
+   "falla": "Muy chico o muy grande",
+   "sintoma": "Chico: la válvula no cierra y se quema. Grande: tictac fuerte",
+   "gravedad": "media"
+  },
+  {
+   "id": "arbol-de-levas-puesta-a-punto",
+   "sistema": "Culata y distribución",
+   "pieza": "Árbol de levas (puesta a punto)",
+   "armado": "Marcas alineadas con el cigüeñal",
+   "falla": "Un diente corrido",
+   "sintoma": "Potencia corrida hacia bajas o altas rpm; ralentí raro",
+   "gravedad": "grave"
+  },
+  {
+   "id": "arbol-de-levas-puesta-a-punto-2",
+   "sistema": "Culata y distribución",
+   "pieza": "Árbol de levas (puesta a punto)",
+   "armado": "Marcas alineadas con el cigüeñal",
+   "falla": "Dos dientes o más",
+   "sintoma": "Las válvulas chocan contra el pistón",
+   "gravedad": "rotura"
+  },
+  {
+   "id": "cadena-y-tensor-de-distribucion",
+   "sistema": "Culata y distribución",
+   "pieza": "Cadena y tensor de distribución",
+   "armado": "Tensión correcta al cerrar",
+   "falla": "Cadena floja",
+   "sintoma": "Matraca en ralentí; puede saltar dientes",
+   "gravedad": "grave"
+  },
+  {
+   "id": "balancines-o-botadores",
+   "sistema": "Culata y distribución",
+   "pieza": "Balancines o botadores",
+   "armado": "Cada uno en su posición, eje lubricado",
+   "falla": "Balancín cambiado de lugar",
+   "sintoma": "El juego de válvulas no se puede ajustar; tictac",
+   "gravedad": "leve"
+  },
+  {
+   "id": "tapa-de-valvulas-y-junta",
+   "sistema": "Culata y distribución",
+   "pieza": "Tapa de válvulas y junta",
+   "armado": "Junta asentada, tornillos parejos",
+   "falla": "Junta corrida",
+   "sintoma": "Aceite sobre el cilindro caliente: humo",
+   "gravedad": "leve"
+  },
+  {
+   "id": "aceite",
+   "sistema": "Lubricación",
+   "pieza": "Aceite",
+   "armado": "Viscosidad y nivel correctos",
+   "falla": "Nivel bajo, alto o tipo incorrecto",
+   "sintoma": "Bajo: sube la temperatura y aparecen ruidos metálicos. Alto: espuma y el embrague patina",
+   "gravedad": "grave"
+  },
+  {
+   "id": "bomba-de-aceite",
+   "sistema": "Lubricación",
+   "pieza": "Bomba de aceite",
+   "armado": "Cebada con aceite al armar",
+   "falla": "Bomba seca",
+   "sintoma": "Sin presión los primeros segundos: se dañan biela y leva",
+   "gravedad": "rotura"
+  },
+  {
+   "id": "colador-o-filtro-de-aceite",
+   "sistema": "Lubricación",
+   "pieza": "Colador o filtro de aceite",
+   "armado": "Limpio y bien asentado",
+   "falla": "Mal colocado",
+   "sintoma": "Circulan partículas; ruido que crece con el uso",
+   "gravedad": "media"
+  },
+  {
+   "id": "tapon-de-drenaje",
+   "sistema": "Lubricación",
+   "pieza": "Tapón de drenaje",
+   "armado": "Arandela nueva, torque indicado",
+   "falla": "Flojo o pasado de torque",
+   "sintoma": "Flojo: gotea aceite. Pasado: se rompe la rosca del cárter",
+   "gravedad": "media"
+  },
+  {
+   "id": "juntas-toricas-de-los-conductos",
+   "sistema": "Lubricación",
+   "pieza": "Juntas tóricas de los conductos",
+   "armado": "Todas presentes",
+   "falla": "Falta una",
+   "sintoma": "Poca presión de aceite en la culata: se raya la leva",
+   "gravedad": "grave"
+  },
+  {
+   "id": "filtro-de-aire",
+   "sistema": "Admisión y combustible",
+   "pieza": "Filtro de aire",
+   "armado": "Sellado contra su caja",
+   "falla": "Entra aire sin filtrar",
+   "sintoma": "Desgaste de cilindro y aros con el tiempo de banco",
+   "gravedad": "media"
+  },
+  {
+   "id": "fuelle-de-admision",
+   "sistema": "Admisión y combustible",
+   "pieza": "Fuelle de admisión",
+   "armado": "Abrazaderas apretadas",
+   "falla": "Toma falsa de aire",
+   "sintoma": "Ralentí alto que tarda en bajar; mezcla pobre",
+   "gravedad": "media"
+  },
+  {
+   "id": "multiple-de-admision-y-junta",
+   "sistema": "Admisión y combustible",
+   "pieza": "Múltiple de admisión y junta",
+   "armado": "Junta nueva, torque indicado",
+   "falla": "Toma falsa de aire",
+   "sintoma": "Mezcla pobre: sube la temperatura y aparece detonación",
+   "gravedad": "grave"
+  },
+  {
+   "id": "surtidor-de-alta",
+   "sistema": "Admisión y combustible",
+   "pieza": "Surtidor de alta",
+   "armado": "Tamaño acorde al escape y al filtro",
+   "falla": "Muy chico o muy grande",
+   "sintoma": "Chico: pobre a fondo, se recalienta. Grande: rico, petardea, humo negro",
+   "gravedad": "media"
+  },
+  {
+   "id": "surtidor-de-baja",
+   "sistema": "Admisión y combustible",
+   "pieza": "Surtidor de baja",
+   "armado": "Tamaño acorde al motor",
+   "falla": "Incorrecto",
+   "sintoma": "Cuesta arrancar; ralentí inestable",
+   "gravedad": "leve"
+  },
+  {
+   "id": "aguja-y-clip",
+   "sistema": "Admisión y combustible",
+   "pieza": "Aguja y clip",
+   "armado": "Posición del clip",
+   "falla": "Muy alta o muy baja",
+   "sintoma": "Tirones a medio acelerador",
+   "gravedad": "leve"
+  },
+  {
+   "id": "tornillo-de-mezcla-y-de-ralenti",
+   "sistema": "Admisión y combustible",
+   "pieza": "Tornillo de mezcla y de ralentí",
+   "armado": "Vueltas desde cerrado",
+   "falla": "Desajustados",
+   "sintoma": "Se apaga en ralentí o queda acelerado",
+   "gravedad": "leve"
+  },
+  {
+   "id": "nivel-del-flotante",
+   "sistema": "Admisión y combustible",
+   "pieza": "Nivel del flotante",
+   "armado": "Altura medida",
+   "falla": "Alto o bajo",
+   "sintoma": "Alto: se ahoga y gotea nafta. Bajo: se queda sin nafta a fondo",
+   "gravedad": "media"
+  },
+  {
+   "id": "cable-del-acelerador",
+   "sistema": "Admisión y combustible",
+   "pieza": "Cable del acelerador",
+   "armado": "Juego libre en el puño",
+   "falla": "Sin juego",
+   "sintoma": "No vuelve del todo a ralentí",
+   "gravedad": "leve"
+  },
+  {
+   "id": "volante-magnetico",
+   "sistema": "Encendido y sistema eléctrico",
+   "pieza": "Volante magnético",
+   "armado": "Chaveta en su ranura, tuerca al torque",
+   "falla": "Chaveta corrida",
+   "sintoma": "Encendido desfasado: no arranca o petardea",
+   "gravedad": "grave"
+  },
+  {
+   "id": "estator-y-bobina-captora",
+   "sistema": "Encendido y sistema eléctrico",
+   "pieza": "Estator y bobina captora",
+   "armado": "Distancia al volante",
+   "falla": "Demasiado separada",
+   "sintoma": "Chispa débil o intermitente a altas rpm",
+   "gravedad": "media"
+  },
+  {
+   "id": "cdi-o-ecu",
+   "sistema": "Encendido y sistema eléctrico",
+   "pieza": "CDI o ECU",
+   "armado": "Curva de avance elegida",
+   "falla": "Avance excesivo",
+   "sintoma": "Detonación y más temperatura",
+   "gravedad": "grave"
+  },
+  {
+   "id": "puesta-a-punto-del-encendido",
+   "sistema": "Encendido y sistema eléctrico",
+   "pieza": "Puesta a punto del encendido",
+   "armado": "Marca del volante con lámpara estroboscópica",
+   "falla": "Atrasada o adelantada",
+   "sintoma": "Atrasada: escape muy caliente y poca potencia. Adelantada: cascabeleo",
+   "gravedad": "grave"
+  },
+  {
+   "id": "bobina-de-alta-y-cable",
+   "sistema": "Encendido y sistema eléctrico",
+   "pieza": "Bobina de alta y cable",
+   "armado": "Conexiones y masa firmes",
+   "falla": "Masa floja",
+   "sintoma": "Fallas de encendido sueltas (el motor \"tose\")",
+   "gravedad": "leve"
+  },
+  {
+   "id": "bujia-y-pipa",
+   "sistema": "Encendido y sistema eléctrico",
+   "pieza": "Bujía y pipa",
+   "armado": "Grado térmico, luz de electrodos, torque",
+   "falla": "Grado o luz incorrectos",
+   "sintoma": "Fría: se ensucia. Caliente: preencendido. Luz grande: falla a altas rpm",
+   "gravedad": "media"
+  },
+  {
+   "id": "distribuidor-varios-cilindros",
+   "sistema": "Encendido y sistema eléctrico",
+   "pieza": "Distribuidor (varios cilindros)",
+   "armado": "Cables en el orden de encendido",
+   "falla": "Cables cruzados",
+   "sintoma": "Petardeo en admisión o escape; puede no arrancar",
+   "gravedad": "media"
+  },
+  {
+   "id": "motor-de-arranque-y-bateria",
+   "sistema": "Encendido y sistema eléctrico",
+   "pieza": "Motor de arranque y batería",
+   "armado": "Bornes limpios y apretados",
+   "falla": "Mala conexión",
+   "sintoma": "No gira o gira lento",
+   "gravedad": "leve"
+  },
+  {
+   "id": "regulador-rectificador",
+   "sistema": "Encendido y sistema eléctrico",
+   "pieza": "Regulador rectificador",
+   "armado": "Conexión correcta",
+   "falla": "Mal conectado",
+   "sintoma": "La batería se descarga o se sobrecarga",
+   "gravedad": "leve"
+  },
+  {
+   "id": "junta-del-escape",
+   "sistema": "Escape y refrigeración",
+   "pieza": "Junta del escape",
+   "armado": "Nueva, tuercas al torque",
+   "falla": "Falta o queda floja",
+   "sintoma": "Chistido rítmico; petardeo al soltar el acelerador",
+   "gravedad": "leve"
+  },
+  {
+   "id": "colector",
+   "sistema": "Escape y refrigeración",
+   "pieza": "Colector",
+   "armado": "Largo y diámetro acordes a la leva",
+   "falla": "Combinación mala con la leva",
+   "sintoma": "Bache de par en medio régimen",
+   "gravedad": "leve"
+  },
+  {
+   "id": "silenciador",
+   "sistema": "Escape y refrigeración",
+   "pieza": "Silenciador",
+   "armado": "Tipo acorde al pedido",
+   "falla": "Directo o sin silenciador",
+   "sintoma": "El ruido supera el límite del pedido",
+   "gravedad": "leve"
+  },
+  {
+   "id": "abrazaderas-y-soportes-del-escape",
+   "sistema": "Escape y refrigeración",
+   "pieza": "Abrazaderas y soportes del escape",
+   "armado": "Firmes",
+   "falla": "Flojos",
+   "sintoma": "Vibración y zumbido metálico",
+   "gravedad": "leve"
+  },
+  {
+   "id": "aletas-de-refrigeracion-aire",
+   "sistema": "Escape y refrigeración",
+   "pieza": "Aletas de refrigeración (aire)",
+   "armado": "Libres, sin obstrucciones",
+   "falla": "Tapadas",
+   "sintoma": "Se recalienta en sesiones largas de banco",
+   "gravedad": "media"
+  },
+  {
+   "id": "radiador-y-mangueras-liquido",
+   "sistema": "Escape y refrigeración",
+   "pieza": "Radiador y mangueras (líquido)",
+   "armado": "Abrazaderas apretadas",
+   "falla": "Pérdida de líquido",
+   "sintoma": "La temperatura sube; sale vapor",
+   "gravedad": "grave"
+  },
+  {
+   "id": "bomba-de-agua",
+   "sistema": "Escape y refrigeración",
+   "pieza": "Bomba de agua",
+   "armado": "Sello bien colocado",
+   "falla": "Sello dañado",
+   "sintoma": "El líquido pasa al aceite",
+   "gravedad": "grave"
+  },
+  {
+   "id": "termostato",
+   "sistema": "Escape y refrigeración",
+   "pieza": "Termostato",
+   "armado": "Orientación correcta",
+   "falla": "Al revés o ausente",
+   "sintoma": "El motor no llega a temperatura o se recalienta",
+   "gravedad": "media"
+  },
+  {
+   "id": "liquido-y-purga",
+   "sistema": "Escape y refrigeración",
+   "pieza": "Líquido y purga",
+   "armado": "Circuito sin aire",
+   "falla": "Burbuja de aire",
+   "sintoma": "Picos de temperatura",
+   "gravedad": "media"
+  },
+  {
+   "id": "electroventilador",
+   "sistema": "Escape y refrigeración",
+   "pieza": "Electroventilador",
+   "armado": "Conectado",
+   "falla": "Desconectado",
+   "sintoma": "Se recalienta en ralentí",
+   "gravedad": "media"
+  },
+  {
+   "id": "engranaje-primario",
+   "sistema": "Embrague y transmisión primaria",
+   "pieza": "Engranaje primario",
+   "armado": "Tuerca al torque, con arandela de traba doblada",
+   "falla": "Tuerca floja",
+   "sintoma": "Ruido de engranajes que crece hasta que se suelta",
+   "gravedad": "grave"
+  },
+  {
+   "id": "campana-del-embrague",
+   "sistema": "Embrague y transmisión primaria",
+   "pieza": "Campana del embrague",
+   "armado": "Arandela de empuje en su lugar",
+   "falla": "Falta la arandela",
+   "sintoma": "Juego y ruido al embragar",
+   "gravedad": "media"
+  },
+  {
+   "id": "discos-de-friccion-y-separadores",
+   "sistema": "Embrague y transmisión primaria",
+   "pieza": "Discos de fricción y separadores",
+   "armado": "Alternados, cantidad completa, remojados en aceite",
+   "falla": "Orden o cantidad incorrectos",
+   "sintoma": "El embrague patina: suben las rpm pero no acelera",
+   "gravedad": "media"
+  },
+  {
+   "id": "resortes-del-embrague",
+   "sistema": "Embrague y transmisión primaria",
+   "pieza": "Resortes del embrague",
+   "armado": "Apriete parejo en cruz",
+   "falla": "Apriete desparejo",
+   "sintoma": "El embrague tironea al soltarlo",
+   "gravedad": "leve"
+  },
+  {
+   "id": "juego-libre-del-cable-de-embrague",
+   "sistema": "Embrague y transmisión primaria",
+   "pieza": "Juego libre del cable de embrague",
+   "armado": "Medido en la palanca",
+   "falla": "Sin juego o con demasiado",
+   "sintoma": "Sin juego: patina. Demasiado: rascan los cambios y avanza en punto muerto",
+   "gravedad": "leve"
+  },
+  {
+   "id": "mecanismo-de-accionamiento",
+   "sistema": "Embrague y transmisión primaria",
+   "pieza": "Mecanismo de accionamiento",
+   "armado": "Engrasado, en su orientación",
+   "falla": "Montado al revés",
+   "sintoma": "El embrague no desacopla",
+   "gravedad": "media"
+  },
+  {
+   "id": "ejes-primario-y-secundario",
+   "sistema": "Caja de cambios",
+   "pieza": "Ejes primario y secundario",
+   "armado": "Arandelas y seguros en orden",
+   "falla": "Falta una arandela",
+   "sintoma": "Juego axial: las marchas saltan",
+   "gravedad": "grave"
+  },
+  {
+   "id": "engranajes-de-1-a-a-5-a",
+   "sistema": "Caja de cambios",
+   "pieza": "Engranajes de 1.ª a 5.ª",
+   "armado": "Dientes de enganche orientados hacia su par",
+   "falla": "Engranaje dado vuelta",
+   "sintoma": "Esa marcha no entra o se sale bajo carga",
+   "gravedad": "grave"
+  },
+  {
+   "id": "relaciones-de-marcha",
+   "sistema": "Caja de cambios",
+   "pieza": "Relaciones de marcha",
+   "armado": "Escalonamiento elegido",
+   "falla": "Saltos mal repartidos",
+   "sintoma": "Caídas grandes de rpm entre cambios; peor tiempo en el cuarto de milla",
+   "gravedad": "leve"
+  },
+  {
+   "id": "horquillas-selectoras",
+   "sistema": "Caja de cambios",
+   "pieza": "Horquillas selectoras",
+   "armado": "Cada horquilla en la ranura de su engranaje",
+   "falla": "Horquilla en el engranaje equivocado",
+   "sintoma": "Dos marchas a la vez: la caja se traba",
+   "gravedad": "rotura"
+  },
+  {
+   "id": "tambor-selector",
+   "sistema": "Caja de cambios",
+   "pieza": "Tambor selector",
+   "armado": "En punto muerto al armar",
+   "falla": "Fuera de fase",
+   "sintoma": "Marchas en orden incorrecto y falsos puntos muertos",
+   "gravedad": "grave"
+  },
+  {
+   "id": "eje-y-pedal-de-cambios",
+   "sistema": "Caja de cambios",
+   "pieza": "Eje y pedal de cambios",
+   "armado": "Resorte de retorno y trinquete enganchados",
+   "falla": "Resorte mal enganchado",
+   "sintoma": "El pedal no vuelve y no pasa cambios",
+   "gravedad": "media"
+  },
+  {
+   "id": "sensor-de-punto-muerto",
+   "sistema": "Caja de cambios",
+   "pieza": "Sensor de punto muerto",
+   "armado": "Conectado",
+   "falla": "Desconectado",
+   "sintoma": "No se enciende la luz de punto muerto",
+   "gravedad": "leve"
+  },
+  {
+   "id": "reten-del-eje-de-salida",
+   "sistema": "Caja de cambios",
+   "pieza": "Retén del eje de salida",
+   "armado": "Nuevo, labio hacia adentro",
+   "falla": "Colocado al revés",
+   "sintoma": "Pierde aceite por el piñón",
+   "gravedad": "media"
+  },
+  {
+   "id": "pinon-de-salida",
+   "sistema": "Transmisión final",
+   "pieza": "Piñón de salida",
+   "armado": "Seguro o tornillo con traba",
+   "falla": "Sin traba",
+   "sintoma": "Se afloja; ruido y la cadena salta",
+   "gravedad": "grave"
+  },
+  {
+   "id": "cadena-y-eslabon-maestro",
+   "sistema": "Transmisión final",
+   "pieza": "Cadena y eslabón maestro",
+   "armado": "Clip con la abertura hacia atrás del sentido de giro",
+   "falla": "Clip al revés",
+   "sintoma": "El clip sale y la cadena se corta",
+   "gravedad": "rotura"
+  },
+  {
+   "id": "tension-de-la-cadena",
+   "sistema": "Transmisión final",
+   "pieza": "Tensión de la cadena",
+   "armado": "Flecha medida en el tramo inferior",
+   "falla": "Muy tensa o muy floja",
+   "sintoma": "Tensa: daña el rodamiento de salida. Floja: golpea y salta",
+   "gravedad": "media"
+  },
+  {
+   "id": "corona",
+   "sistema": "Transmisión final",
+   "pieza": "Corona",
+   "armado": "Alineada con el piñón",
+   "falla": "Desalineada",
+   "sintoma": "Ruido en el cuarto de milla y desgaste lateral",
+   "gravedad": "leve"
+  },
+  {
+   "id": "relacion-final",
+   "sistema": "Transmisión final",
+   "pieza": "Relación final",
+   "armado": "Dientes de piñón y corona",
+   "falla": "Muy larga o muy corta",
+   "sintoma": "Larga: no llega al corte en la última marcha. Corta: llega al corte demasiado pronto",
+   "gravedad": "leve"
+  },
+  {
+   "id": "tornillos-y-esparragos",
+   "sistema": "Tornillería y juntas",
+   "pieza": "Tornillos y espárragos",
+   "armado": "Torque y orden de apriete",
+   "falla": "Flojos",
+   "sintoma": "Vibran, pierden fluidos y se aflojan con el uso",
+   "gravedad": "media"
+  },
+  {
+   "id": "tornillos-y-esparragos-2",
+   "sistema": "Tornillería y juntas",
+   "pieza": "Tornillos y espárragos",
+   "armado": "Torque y orden de apriete",
+   "falla": "Pasados de torque",
+   "sintoma": "Rosca rota o pieza fisurada",
+   "gravedad": "grave"
+  },
+  {
+   "id": "juntas-y-sellador",
+   "sistema": "Tornillería y juntas",
+   "pieza": "Juntas y sellador",
+   "armado": "Juntas nuevas, sellador en capa fina",
+   "falla": "Exceso de sellador",
+   "sintoma": "El sobrante tapa conductos de aceite",
+   "gravedad": "grave"
+  },
+  {
+   "id": "arandelas-de-cobre",
+   "sistema": "Tornillería y juntas",
+   "pieza": "Arandelas de cobre",
+   "armado": "Nuevas en cada armado",
+   "falla": "Reutilizadas",
+   "sintoma": "Goteo en el tapón o en las conexiones",
+   "gravedad": "leve"
+  }
+ ]
+}

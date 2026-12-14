@@ -1,0 +1,1 @@
+# Un patron por linea (ademas de los de fabrica: .git, node_modules, __pycache__, *.pyc, .DS_Store, Thumbs.db, .venv, venv, build, dist, .dart_tool, .gradle, .idea)

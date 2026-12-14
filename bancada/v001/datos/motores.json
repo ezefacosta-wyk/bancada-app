@@ -1,0 +1,13 @@
+{
+ "motores": [
+  {"id": "mono-2t-50", "nombre": "Monocilíndrico 2T", "cilindrada_cc": 50, "cilindros": 1, "tiempos": 2, "disposicion": "vertical", "caracter": "Agudo, chillón, humo", "desbloqueo_nivel": 1},
+  {"id": "mono-4t-125", "nombre": "Monocilíndrico 4T de calle", "cilindrada_cc": 125, "cilindros": 1, "tiempos": 4, "disposicion": "vertical", "caracter": "Golpe parejo, áspero", "desbloqueo_nivel": 2},
+  {"id": "mono-4t-250", "nombre": "Monocilíndrico 4T de cross", "cilindrada_cc": 250, "cilindros": 1, "tiempos": 4, "disposicion": "vertical", "caracter": "Seco, explosivo", "desbloqueo_nivel": 4},
+  {"id": "bi-paralelo-400", "nombre": "Bicilíndrico paralelo", "cilindrada_cc": 400, "cilindros": 2, "tiempos": 4, "disposicion": "paralelo", "caracter": "Ronroneo regular", "desbloqueo_nivel": 6},
+  {"id": "vtwin-45-1200", "nombre": "V-twin 45° custom", "cilindrada_cc": 1200, "cilindros": 2, "tiempos": 4, "disposicion": "V 45°", "caracter": "Ralentí irregular", "desbloqueo_nivel": 9},
+  {"id": "vtwin-90-900", "nombre": "V-twin 90° deportivo", "cilindrada_cc": 900, "cilindros": 2, "tiempos": 4, "disposicion": "V 90°", "caracter": "Grave y redondo", "desbloqueo_nivel": 12},
+  {"id": "tri-linea-800", "nombre": "Tricilíndrico en línea", "cilindrada_cc": 800, "cilindros": 3, "tiempos": 4, "disposicion": "en línea", "caracter": "Aullido metálico", "desbloqueo_nivel": 15},
+  {"id": "boxer-1000", "nombre": "Bóxer bicilíndrico", "cilindrada_cc": 1000, "cilindros": 2, "tiempos": 4, "disposicion": "bóxer", "caracter": "Pulso grave y lateral", "desbloqueo_nivel": 18},
+  {"id": "tetra-linea-600", "nombre": "Tetracilíndrico en línea", "cilindrada_cc": 600, "cilindros": 4, "tiempos": 4, "disposicion": "en línea", "caracter": "Grito a 15.000 rpm", "desbloqueo_nivel": 22}
+ ]
+}
