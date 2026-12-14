@@ -288,6 +288,59 @@
     "borrados": 0,
     "sin_cambios": 22
    }
+  },
+  {
+   "id": "v008",
+   "fecha": "2026-12-14 19:42",
+   "descripcion": "Rendimiento gráfico: calidad ajustable, cuadros por segundo, placa detectada y vibración suave",
+   "estado": "cerrada",
+   "archivos": {
+    "README.md": "e486371778195b3967f8308f8df74b378454102ca55c3690bd628a96f7a548db",
+    "index.html": "0b0d1c4a167d9886f4f4fbdf89d40676135f023bb3f59e164245f306e1195f82",
+    "vite.config.ts": "08fe88eef4b1492e49e0d5652ca57f1df70f612c9ada2f14e1938242b5f981c9",
+    ".gitignore": "790e3169bc19b046fe55ba1da6d13b976c28363c8c00462a2195fe5faf260910",
+    "package-lock.json": "7e5cf450f03fc980bde1c5351044109d15c3865e631b030821db0d634c929a51",
+    "package.json": "c3e0aa993fed1b6b688ed3588710f95876bf5f5f8da637260e8c224c6cdc4f3f",
+    "tsconfig.json": "471c3477efd6138142d86136eec395a545779dcec0316b6384853269c5552a48",
+    "src/vite-env.d.ts": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+    "src/estilos.css": "21063dd33e5b7ac00e2b8ab668e0f9162de24426bfc32e8b0912f2d964f5e237",
+    "src/main.ts": "610da5b93af811ce13177d702ec7b630effaeadecd00f85a5836c574d5a869c8",
+    "src/scene/escena.ts": "f4f7eeb1c058813d50abcb8d5abdc9dcd9f3cca1eec6e2b3d7c231ab8cb2f4bd",
+    "src/scene/modelo-motor.ts": "69b7e1f773a22c459cb1363c14bc38ca5521a9415e963d75d20ca9bd598012c8",
+    "src/game/armado.ts": "7ddc13a438b7806d25785f15d7c2efb9f4da73482c7f465c398fb5d01d798675",
+    "src/game/tipos.ts": "f2515414e5bfb8ebf7dbe60b6e464f7d6eb1db998e1a3a3c87ba3419d6c2bccb",
+    "src/game/datos.ts": "03a596550ebfcb88f58efc4e5037b8d6830761d6a128a4da78d25da4dfce7289",
+    "src/game/pedidos.ts": "b9a9cfedcf29cbc5ba1073661e1d3f1ee57a0d0a8b57bd24efcb47a4b1f29154",
+    "src/game/estado.ts": "fe82610507df0efc35a3b948d534bf7ea2a0029f57c5966c357f09e0d80426aa",
+    "src/audio/motor-audio.ts": "18fa5488be49e70f1f82ccad40836fd7226a3871f42abc53cd52d5fe15dcfc04",
+    "public/audio/procesador-motor.js": "36d5f511fd40d697da792e585b864aaf995459824ab231e2a1d375f3a633d65a",
+    "public/audio/motor.wasm": "981b02d0c8d47c8782293810126565faa2d18e7d0312cc9498d4f00f85e2bd75",
+    "diseno/banco-de-armado-taller.dc.html": "63b6f9c77b568881f8a1cc49e3a9409f99d1bb4d3ff9c7fd8db1968258cc9727",
+    "diseno/banco-de-pruebas-tecnico.dc.html": "dcf47d200a0ea25c8194c2a2231e88d266a6a6bc5e0a613ce6d1c2fd5699db5f",
+    "diseno/dinamometro-taller.dc.html": "a7c83c190449fd71afd1f6160e656beb43bcecc11eebc732f14d73f5d0b4dbfb",
+    "diseno/catalogo-de-piezas.dc.html": "6e749295979b7983d1e44f221d04202607c435be77628bbd229c0452b21b9c02",
+    "diseno/banco-de-pruebas-taller.dc.html": "6be46fd273f737314f6bb8421cfa9b8b69c384eb2d1397c5d8721d0f4138cc01",
+    "sim/README.md": "c1c6ea51941e412ccc230b607dd73f81bb15a802a23e00a76038160b3bf25b56",
+    "sim/compilar.sh": "a3e48100d72dc383ba4984e4b896c897b2b211f748fb07fd6fc7dbd921e7aa23",
+    "sim/puente/motor.cpp": "08cd89087d22a6eab38087972794a29fb9f81d00fdd8775e6a403a32600bcbc2",
+    "sim/puente/prueba_nativa.cpp": "261630c66bbf06b63e7807045a5502fdf2e818100794c471e96202575da18e3a",
+    "scripts/verificar-datos.ts": "99c3e3e61bad8b77101eb7fda068779b4ea9fd53501dd9395a02ec3f33bd1b60",
+    "prueba-sonido/app.js": "0eeda64ef54c950a82ad6cadd1dbbb0ffcf005179e1b32e4b53ec602c61245cf",
+    "prueba-sonido/index.html": "80273d25c7508b7563738b6de311baabc6acec08ae67e8687a50e6f109d86283",
+    "prueba-sonido/procesador.js": "27bfb3bc9aeb090780764c001e7feeab592e93c6ae9a3bf5d8bc7bdf8cffd47f",
+    "prueba-sonido/motor.wasm": "981b02d0c8d47c8782293810126565faa2d18e7d0312cc9498d4f00f85e2bd75",
+    "datos/motores.json": "6c3df7c5ff76f06b96c0e13b7c767f4db8438a58b2dacb1b3d0ee8fdbb8854ae",
+    "datos/piezas.json": "d86fa29ae29c3f57a5c47ccc71ace101f04f068e9af56af203c7a34a022b4adc",
+    "datos/fallas.json": "4928bdc4599c50c05c3f8d7571c82baf7a9c59bec2c86f0508f0ea3a12693071",
+    "docs/documento-de-diseno.md": "379eee479150ab48f8c7958562de33a830e0060ef484daa505608147cd0b3174",
+    "docs/piezas-y-fallas.md": "c1b09c32f300e21f64b389607c81fb2970b30b158348c2a99c7a18963f00e763"
+   },
+   "resumen": {
+    "agregados": 0,
+    "modificados": 4,
+    "borrados": 0,
+    "sin_cambios": 35
+   }
   }
  ]
 }

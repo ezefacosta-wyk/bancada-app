@@ -25,3 +25,12 @@
 | `sim/puente/motor.cpp` | modificado | +7 / -2 lineas | El silenciador cambia la respiración y la compresión la eficiencia |
 | `src/main.ts` | modificado | +618 / -13 lineas | Pantallas y flujo: taller, armado paso a paso, banco de pruebas, dinamómetro y entrega con reclamos |
 | `vite.config.ts` | modificado | +7 / -0 lineas | Rutas relativas y Three.js en archivo propio |
+
+## Contenido actual de esta carpeta (tras cerrar v008)
+
+Se conservan solo los archivos que cambiaron o se borraron en v008. El resto paso a v008 sin cambios (35 archivos).
+
+- `README.md` (modificado en v008)
+- `src/estilos.css` (modificado en v008)
+- `src/main.ts` (modificado en v008)
+- `src/scene/escena.ts` (modificado en v008)
