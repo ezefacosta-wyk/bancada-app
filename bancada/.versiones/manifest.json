@@ -70,6 +70,42 @@
     "borrados": 0,
     "sin_cambios": 19
    }
+  },
+  {
+   "id": "v003",
+   "fecha": "2026-12-14 11:12",
+   "descripcion": "Diseño de la pantalla del dinamómetro (estilo Taller)",
+   "estado": "cerrada",
+   "archivos": {
+    "README.md": "06a5dc5fe5647cc0348162627458fd2325b4b039e99ec744b9d22cb62813970d",
+    "index.html": "8a2690e0666168fb369480e0e1cf185019681a507c128ba2109d0ee76b2494bf",
+    "vite.config.ts": "e19bae7b9529ac03f3699507197796491695dd8b92a32f04cea21aa703f820c4",
+    ".gitignore": "790e3169bc19b046fe55ba1da6d13b976c28363c8c00462a2195fe5faf260910",
+    "package-lock.json": "7e5cf450f03fc980bde1c5351044109d15c3865e631b030821db0d634c929a51",
+    "package.json": "c3e0aa993fed1b6b688ed3588710f95876bf5f5f8da637260e8c224c6cdc4f3f",
+    "tsconfig.json": "471c3477efd6138142d86136eec395a545779dcec0316b6384853269c5552a48",
+    "src/main.ts": "868dd490652e616c3a9befea0dfb80b188dfeb69d6a06e45cc022e576bc12143",
+    "src/game/tipos.ts": "2c813a833ecf3c171b5004ea17945b74ba156bba85a47c59b033ddd8fca33a9c",
+    "src/game/datos.ts": "f30a7c0b8f5dbb184c86f21a20a2ed35c240ed55bdb8732bffbfa8779d4a2b1f",
+    "diseno/banco-de-armado-taller.dc.html": "63b6f9c77b568881f8a1cc49e3a9409f99d1bb4d3ff9c7fd8db1968258cc9727",
+    "diseno/banco-de-pruebas-tecnico.dc.html": "dcf47d200a0ea25c8194c2a2231e88d266a6a6bc5e0a613ce6d1c2fd5699db5f",
+    "diseno/dinamometro-taller.dc.html": "a7c83c190449fd71afd1f6160e656beb43bcecc11eebc732f14d73f5d0b4dbfb",
+    "diseno/catalogo-de-piezas.dc.html": "6e749295979b7983d1e44f221d04202607c435be77628bbd229c0452b21b9c02",
+    "diseno/banco-de-pruebas-taller.dc.html": "6be46fd273f737314f6bb8421cfa9b8b69c384eb2d1397c5d8721d0f4138cc01",
+    "sim/README.md": "98d3dfde86f281e90232e9f92ed0ffa4ec87d5863e55fdc8992c61d7b8afa3f9",
+    "scripts/verificar-datos.ts": "a88211cfdfb3000ddfc60282dc05f0fc9a19411b6e5f948346dbef7cd4156dbc",
+    "datos/motores.json": "6c3df7c5ff76f06b96c0e13b7c767f4db8438a58b2dacb1b3d0ee8fdbb8854ae",
+    "datos/piezas.json": "d86fa29ae29c3f57a5c47ccc71ace101f04f068e9af56af203c7a34a022b4adc",
+    "datos/fallas.json": "b9f8c0c16406089f3401a74f53c27c1528ff740a062cc71d4afe1d7f53f53077",
+    "docs/documento-de-diseno.md": "f01366fa66332683a207a1eaa81658ceec52fbcd3bc7b2500a1c76fee5d33e84",
+    "docs/piezas-y-fallas.md": "08214ecdbf50a72bed98232c9b0bdbbd96ee9e32319a01d07d6e58e5487fc753"
+   },
+   "resumen": {
+    "agregados": 1,
+    "modificados": 1,
+    "borrados": 0,
+    "sin_cambios": 20
+   }
   }
  ]
 }
