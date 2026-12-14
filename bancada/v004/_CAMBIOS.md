@@ -17,3 +17,16 @@
 | `sim/puente/prueba_nativa.cpp` | agregado |  | Prueba nativa: WAV de arranque y aceleraciones, curva de dinamómetro y rendimiento |
 | `README.md` | modificado | +2 / -1 lineas | La tabla de carpetas suma la prueba de sonido |
 | `sim/README.md` | modificado | +43 / -6 lineas | Estado de la fase 0, resultados medidos y plan para engine-sim |
+
+## Contenido actual de esta carpeta (tras cerrar v005)
+
+Se conservan solo los archivos que cambiaron o se borraron en v005. El resto paso a v005 sin cambios (21 archivos).
+
+- `datos/fallas.json` (modificado en v005)
+- `docs/documento-de-diseno.md` (modificado en v005)
+- `docs/piezas-y-fallas.md` (modificado en v005)
+- `prueba-sonido/motor.wasm` (modificado en v005)
+- `scripts/verificar-datos.ts` (modificado en v005)
+- `sim/puente/motor.cpp` (modificado en v005)
+- `src/game/datos.ts` (modificado en v005)
+- `src/game/tipos.ts` (modificado en v005)
