@@ -192,6 +192,49 @@
     "borrados": 0,
     "sin_cambios": 21
    }
+  },
+  {
+   "id": "v006",
+   "fecha": "2026-12-14 13:56",
+   "descripcion": "Motor de sonido: freno de dinamómetro, defectos audibles y compresímetro",
+   "estado": "cerrada",
+   "archivos": {
+    "README.md": "ca23672c639fe80ea188f653abf110f734dabf321a98af3663f6c72198d3b04f",
+    "index.html": "8a2690e0666168fb369480e0e1cf185019681a507c128ba2109d0ee76b2494bf",
+    "vite.config.ts": "e19bae7b9529ac03f3699507197796491695dd8b92a32f04cea21aa703f820c4",
+    ".gitignore": "790e3169bc19b046fe55ba1da6d13b976c28363c8c00462a2195fe5faf260910",
+    "package-lock.json": "7e5cf450f03fc980bde1c5351044109d15c3865e631b030821db0d634c929a51",
+    "package.json": "c3e0aa993fed1b6b688ed3588710f95876bf5f5f8da637260e8c224c6cdc4f3f",
+    "tsconfig.json": "471c3477efd6138142d86136eec395a545779dcec0316b6384853269c5552a48",
+    "src/main.ts": "868dd490652e616c3a9befea0dfb80b188dfeb69d6a06e45cc022e576bc12143",
+    "src/game/tipos.ts": "f2515414e5bfb8ebf7dbe60b6e464f7d6eb1db998e1a3a3c87ba3419d6c2bccb",
+    "src/game/datos.ts": "03a596550ebfcb88f58efc4e5037b8d6830761d6a128a4da78d25da4dfce7289",
+    "diseno/banco-de-armado-taller.dc.html": "63b6f9c77b568881f8a1cc49e3a9409f99d1bb4d3ff9c7fd8db1968258cc9727",
+    "diseno/banco-de-pruebas-tecnico.dc.html": "dcf47d200a0ea25c8194c2a2231e88d266a6a6bc5e0a613ce6d1c2fd5699db5f",
+    "diseno/dinamometro-taller.dc.html": "a7c83c190449fd71afd1f6160e656beb43bcecc11eebc732f14d73f5d0b4dbfb",
+    "diseno/catalogo-de-piezas.dc.html": "6e749295979b7983d1e44f221d04202607c435be77628bbd229c0452b21b9c02",
+    "diseno/banco-de-pruebas-taller.dc.html": "6be46fd273f737314f6bb8421cfa9b8b69c384eb2d1397c5d8721d0f4138cc01",
+    "sim/README.md": "06956aba3a9edd1f3da7b495b41308cd9947aed7b91b62fb7f44e7296cc40634",
+    "sim/compilar.sh": "a3e48100d72dc383ba4984e4b896c897b2b211f748fb07fd6fc7dbd921e7aa23",
+    "sim/puente/motor.cpp": "b2cca95b26d3cb0a0df8f2473e977f39015ca12b4bff589d18b18b25f59e22aa",
+    "sim/puente/prueba_nativa.cpp": "261630c66bbf06b63e7807045a5502fdf2e818100794c471e96202575da18e3a",
+    "scripts/verificar-datos.ts": "99c3e3e61bad8b77101eb7fda068779b4ea9fd53501dd9395a02ec3f33bd1b60",
+    "prueba-sonido/app.js": "0eeda64ef54c950a82ad6cadd1dbbb0ffcf005179e1b32e4b53ec602c61245cf",
+    "prueba-sonido/index.html": "80273d25c7508b7563738b6de311baabc6acec08ae67e8687a50e6f109d86283",
+    "prueba-sonido/procesador.js": "27bfb3bc9aeb090780764c001e7feeab592e93c6ae9a3bf5d8bc7bdf8cffd47f",
+    "prueba-sonido/motor.wasm": "e6ab1d9eb050d550e1ed9d067a2423ca65fc389ed13737dc7ab87c147c2dd796",
+    "datos/motores.json": "6c3df7c5ff76f06b96c0e13b7c767f4db8438a58b2dacb1b3d0ee8fdbb8854ae",
+    "datos/piezas.json": "d86fa29ae29c3f57a5c47ccc71ace101f04f068e9af56af203c7a34a022b4adc",
+    "datos/fallas.json": "4928bdc4599c50c05c3f8d7571c82baf7a9c59bec2c86f0508f0ea3a12693071",
+    "docs/documento-de-diseno.md": "379eee479150ab48f8c7958562de33a830e0060ef484daa505608147cd0b3174",
+    "docs/piezas-y-fallas.md": "c1b09c32f300e21f64b389607c81fb2970b30b158348c2a99c7a18963f00e763"
+   },
+   "resumen": {
+    "agregados": 0,
+    "modificados": 6,
+    "borrados": 0,
+    "sin_cambios": 23
+   }
   }
  ]
 }
