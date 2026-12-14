@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Dinamómetro, estilo Taller</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Barlow:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#F0A030}a:hover{color:#FFC46B}
+</style>
+</helmet>
+<div style="width: 1280px; height: 720px; box-sizing: border-box; background: #1A1714; color: #EDE6DA; font-family: 'Barlow', sans-serif; display: flex; flex-direction: column">
+
+  <header style="height: 64px; box-sizing: border-box; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #3A332B">
+    <div style="font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 3px; color: #F0A030">BANCADA</div>
+    <div style="display: flex; align-items: center; gap: 10px; font-size: 15px">
+      <span style="font-family: 'Barlow Condensed', sans-serif; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #A89C8A">Dinamómetro</span>
+      <span style="font-weight: 600">Pedido: moto de reparto · 125 cc · más de 14 HP · hasta 95 dB</span>
+    </div>
+    <div style="display: flex; gap: 10px">
+      <div style="padding: 6px 12px; border: 1px solid #3A332B; border-radius: 4px; background: #24201C; font-size: 14px"><span style="color: #A89C8A">Nivel</span> <strong>4</strong></div>
+      <div style="padding: 6px 12px; border: 1px solid #3A332B; border-radius: 4px; background: #24201C; font-size: 14px"><span style="color: #A89C8A">$</span> <strong>12.450</strong></div>
+    </div>
+  </header>
+
+  <main style="flex: 1; min-height: 0; box-sizing: border-box; padding: 20px 28px; display: flex; gap: 20px">
+
+    <section style="flex: 1; min-width: 0; background: #201C18; border: 1px solid #3A332B; border-radius: 6px; padding: 14px 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 18px; letter-spacing: 1.5px; text-transform: uppercase; color: #A89C8A">Corrida 3 · barrido de 2.000 rpm al corte</h2>
+        <div style="display: flex; gap: 16px; font-size: 13px">
+          <span><span style="display: inline-block; width: 18px; height: 3px; background: #F0A030; vertical-align: middle"></span> Potencia</span>
+          <span><span style="display: inline-block; width: 18px; height: 3px; background: #7FB3D1; vertical-align: middle"></span> Par</span>
+          <span style="color: #A89C8A"><span style="display: inline-block; width: 18px; border-top: 2px dashed #A89C8A; vertical-align: middle"></span> Corrida anterior (escape original)</span>
+        </div>
+      </div>
+      <svg viewBox="0 0 800 360" width="760" height="342" role="img" aria-label="Curvas de potencia y par contra rpm: la potencia llega a 12,8 HP a 9.200 rpm y no alcanza la meta de 14 HP" style="display: block; margin: 0 auto">
+        <g transform="translate(0,-10)">
+          <g stroke="#2E2924" stroke-width="1">
+            <line x1="60" y1="330" x2="760" y2="330"/><line x1="60" y1="255" x2="760" y2="255"/><line x1="60" y1="180" x2="760" y2="180"/><line x1="60" y1="105" x2="760" y2="105"/><line x1="60" y1="30" x2="760" y2="30"/>
+            <line x1="137.8" y1="30" x2="137.8" y2="330"/><line x1="215.6" y1="30" x2="215.6" y2="330"/><line x1="293.3" y1="30" x2="293.3" y2="330"/><line x1="371.1" y1="30" x2="371.1" y2="330"/><line x1="448.9" y1="30" x2="448.9" y2="330"/><line x1="526.7" y1="30" x2="526.7" y2="330"/><line x1="604.4" y1="30" x2="604.4" y2="330"/><line x1="682.2" y1="30" x2="682.2" y2="330"/>
+          </g>
+          <g font-family="Barlow Condensed, sans-serif" font-size="14" fill="#A89C8A">
+            <text x="50" y="334" text-anchor="end">0</text><text x="50" y="259" text-anchor="end">4</text><text x="50" y="184" text-anchor="end">8</text><text x="50" y="109" text-anchor="end">12</text><text x="50" y="34" text-anchor="end">16 HP</text>
+            <text x="770" y="334">0</text><text x="770" y="259">3</text><text x="770" y="184">6</text><text x="770" y="109">9</text><text x="770" y="34">12</text>
+            <text x="60" y="352" text-anchor="middle">2</text><text x="137.8" y="352" text-anchor="middle">3</text><text x="215.6" y="352" text-anchor="middle">4</text><text x="293.3" y="352" text-anchor="middle">5</text><text x="371.1" y="352" text-anchor="middle">6</text><text x="448.9" y="352" text-anchor="middle">7</text><text x="526.7" y="352" text-anchor="middle">8</text><text x="604.4" y="352" text-anchor="middle">9</text><text x="682.2" y="352" text-anchor="middle">10</text><text x="760" y="352" text-anchor="middle">11 mil rpm</text>
+          </g>
+          <line x1="60" y1="67.5" x2="760" y2="67.5" stroke="#E5533D" stroke-width="1.5" stroke-dasharray="8 5"/>
+          <text x="66" y="60" font-family="Barlow Condensed, sans-serif" font-size="15" font-weight="600" fill="#E5533D">Meta del pedido: 14 HP</text>
+          <polyline points="60,288.8 137.8,258.8 215.6,226.9 293.3,196.9 371.1,166.9 448.9,142.5 526.7,123.8 604.4,116.3 682.2,131.3 760,161.3" fill="none" stroke="#A89C8A" stroke-width="2" stroke-dasharray="6 5"/>
+          <polyline points="60,143 137.8,116.3 215.6,98.5 293.3,84.3 371.1,74.8 448.9,70.5 526.7,69.8 604.4,78.8 682.2,112.8 760,158.5" fill="none" stroke="#7FB3D1" stroke-width="3" stroke-linejoin="round"/>
+          <polyline points="60,290.6 137.8,262.5 215.6,232.5 293.3,200.6 371.1,168.8 448.9,138.8 526.7,110.6 604.4,91.9 620,90 682.2,101.3 760,131.3" fill="none" stroke="#F0A030" stroke-width="3.5" stroke-linejoin="round"/>
+          <circle cx="620" cy="90" r="6" fill="#F0A030" stroke="#1A1714" stroke-width="2"/>
+          <text x="620" y="160" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="16" font-weight="700" fill="#F0A030">12,8 HP · 9.200 rpm</text>
+          <circle cx="487.8" cy="69.5" r="5" fill="#7FB3D1" stroke="#1A1714" stroke-width="2"/>
+          <text x="440" y="96" text-anchor="middle" font-family="Barlow Condensed, sans-serif" font-size="15" font-weight="600" fill="#7FB3D1">10,4 N·m · 7.500 rpm</text>
+        </g>
+      </svg>
+      <div style="display: flex; align-items: baseline; justify-content: space-between">
+        <h3 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 1.5px; text-transform: uppercase; color: #A89C8A">Mezcla aire/combustible</h3>
+        <span style="font-size: 12px; color: #A89C8A">Franja ideal 12,5 a 13,5</span>
+      </div>
+      <svg viewBox="0 0 800 100" width="760" height="95" role="img" aria-label="La mezcla se empobrece arriba de 8.000 rpm y llega a 15,9" style="display: block; margin: 0 auto">
+        <rect x="60" y="60.8" width="700" height="11.7" fill="#7FD18B" fill-opacity="0.18"/>
+        <rect x="526.7" y="8" width="233.3" height="84" fill="#E5533D" fill-opacity="0.08"/>
+        <polyline points="60,66.7 215.6,65.5 371.1,63.2 448.9,59.7 526.7,51.5 604.4,42.2 682.2,36.3 760,32.8" fill="none" stroke="#EDE6DA" stroke-width="2.5"/>
+        <g font-family="Barlow Condensed, sans-serif" font-size="13" fill="#A89C8A"><text x="50" y="70" text-anchor="end">13</text><text x="50" y="36" text-anchor="end">16</text></g>
+        <text x="540" y="24" font-family="Barlow Condensed, sans-serif" font-size="14" font-weight="600" fill="#E5533D">Pobre: 15,9 al corte</text>
+      </svg>
+    </section>
+
+    <section style="width: 300px; flex-shrink: 0; background: #24201C; border: 1px solid #3A332B; border-radius: 6px; padding: 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 10px">
+      <h2 style="margin: 0; font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 18px; letter-spacing: 1.5px; text-transform: uppercase; color: #A89C8A">Resultado</h2>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #3A332B; padding-bottom: 8px"><div><div style="font-size: 12px; color: #A89C8A; text-transform: uppercase; letter-spacing: 1px">Potencia máxima</div><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.1">12,8 HP</div></div><span style="font-size: 13px; font-weight: 600; color: #E5533D">✗ meta 14</span></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #3A332B; padding-bottom: 8px"><div><div style="font-size: 12px; color: #A89C8A; text-transform: uppercase; letter-spacing: 1px">Par máximo</div><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.1">10,4 N·m</div></div><span style="font-size: 13px; color: #A89C8A">+0,3 vs. anterior</span></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #3A332B; padding-bottom: 8px"><div><div style="font-size: 12px; color: #A89C8A; text-transform: uppercase; letter-spacing: 1px">Ruido</div><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.1">91 dB</div></div><span style="font-size: 13px; font-weight: 600; color: #7FD18B">✓ hasta 95</span></div>
+      <div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px dashed #3A332B; padding-bottom: 8px"><div><div style="font-size: 12px; color: #A89C8A; text-transform: uppercase; letter-spacing: 1px">Temperatura máxima</div><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; line-height: 1.1">104 °C</div></div><span style="font-size: 13px; font-weight: 600; color: #F0A030">Alta</span></div>
+      <div style="margin-top: 4px; padding: 12px; border-radius: 4px; background: #2A2420; border-left: 4px solid #F0A030; display: flex; flex-direction: column; gap: 6px">
+        <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 16px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #F0A030">Lectura del banco</div>
+        <div style="font-size: 14px; line-height: 1.4">El escape nuevo respira más, pero el carburador no acompaña: la mezcla se empobrece arriba de 8.000 rpm y sube la temperatura.</div>
+        <div style="font-size: 13px; color: #A89C8A; line-height: 1.4">Probá un surtidor de alta más grande o un carburador de mayor diámetro.</div>
+      </div>
+    </section>
+  </main>
+
+  <div style="height: 6px; background: repeating-linear-gradient(45deg, #F0A030 0 12px, #1A1714 12px 24px)"></div>
+  <footer style="height: 82px; box-sizing: border-box; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; background: #211D19">
+    <div style="display: flex; gap: 12px">
+      <button style="height: 48px; padding: 0 20px; border-radius: 4px; border: 1px solid #3A332B; background: #2E2924; color: #EDE6DA; font-family: 'Barlow', sans-serif; font-size: 15px; font-weight: 600">Repetir corrida</button>
+      <button style="height: 48px; padding: 0 20px; border-radius: 4px; border: 1px solid #E5533D; background: transparent; color: #EDE6DA; font-family: 'Barlow', sans-serif; font-size: 15px; font-weight: 600">● Grabar clip de la corrida</button>
+      <button disabled style="height: 48px; padding: 0 20px; border-radius: 4px; border: 1px solid #3A332B; background: #1E1A16; color: #A89C8A; font-family: 'Barlow', sans-serif; font-size: 15px">Certificar · falta potencia</button>
+    </div>
+    <button style="height: 48px; padding: 0 24px; border-radius: 4px; border: none; background: #F0A030; color: #1A1714; font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase">Volver al armado</button>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":720}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
