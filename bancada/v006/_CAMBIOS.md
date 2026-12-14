@@ -14,3 +14,15 @@
 | `prueba-sonido/procesador.js` | modificado | +3 / -0 lineas | Mensajes de freno y defectos; envía la compresión |
 | `sim/README.md` | modificado | +15 / -0 lineas | Tabla de la interfaz motor_* y efecto de cada defecto |
 | `sim/puente/motor.cpp` | modificado | +92 / -5 lineas | Freno del banco, 8 defectos ocultos con efecto en par y sonido verificado por bandas, compresímetro |
+
+## Contenido actual de esta carpeta (tras cerrar v007)
+
+Se conservan solo los archivos que cambiaron o se borraron en v007. El resto paso a v007 sin cambios (22 archivos).
+
+- `README.md` (modificado en v007)
+- `index.html` (modificado en v007)
+- `prueba-sonido/motor.wasm` (modificado en v007)
+- `sim/README.md` (modificado en v007)
+- `sim/puente/motor.cpp` (modificado en v007)
+- `src/main.ts` (modificado en v007)
+- `vite.config.ts` (modificado en v007)
